@@ -1,0 +1,22 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_1.xsd"
+             version="3.1">
+    <persistence-unit name="UrlShortener">
+
+        <class>earth.tobi.urlshortener.model.Url</class>
+
+
+        <properties>
+            <!-- JDBC properties -->
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://db.url.tobi.earth:3306/urlshortener"/>
+            <property name="jakarta.persistence.jdbc.user" value="urlshortener_app"/>
+            <property name="jakarta.persistence.jdbc.password" value="urlshortener_db_password"/>
+            <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
+
+            <!-- Hibernate properties -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>

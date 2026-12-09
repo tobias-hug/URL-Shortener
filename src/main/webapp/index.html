@@ -1,10 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>URL Shortener</title>
 </head>
 <body>
-$END$
+    <h1>URL SHORTENER</h1>
+
+    <form id="shortener-form" action="./url/create" method="post">
+        <label for="url">URL</label>
+        <input type="url" id="url" name="url" required>
+
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <button type="submit">Shorten</button>
+    </form>
+    <p id="status" role="status"></p>
+
+    <script src="./index.js" defer></script>
+
+<script src="index.js"></script>
 </body>
 </html>

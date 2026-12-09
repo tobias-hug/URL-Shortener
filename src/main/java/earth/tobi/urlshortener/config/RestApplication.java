@@ -1,9 +1,9 @@
-package earth.tobi.urlshortener;
+package earth.tobi.urlshortener.config;
 
 import jakarta.ws.rs.ApplicationPath;
 import jakarta.ws.rs.core.Application;
 
-@ApplicationPath("/api")
-public class API extends Application {
+@ApplicationPath("/")
+public class RestApplication extends Application {
 
 }
